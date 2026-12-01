@@ -30,8 +30,3 @@ bun run build      # dist/client (assets) + dist/portfolio/index.js (Worker)
   it to your inbox with an email API (key in Sites → Secrets) or save it to D1.
 
 Motion respects `prefers-reduced-motion`, and the preloader runs once per tab.
-
-## Deploy with Freebuff Sites
-
-`deploy.json` points at the build output. After `bun run build`, deploy with
-the `sites_deploy` tool from this directory.
