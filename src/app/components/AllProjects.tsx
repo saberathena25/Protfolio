@@ -72,7 +72,7 @@ export function AllProjects() {
             </div>
 
             <ul className="project-list">
-              {list.filter((repo) => repo.name.toLowerCase() !== 'protfolio').map((repo, index) => (
+              {list.map((repo, index) => (
                 <li key={repo.name} className="project-row">
                   <a className="project-link" href={repo.href} target="_blank" rel="noreferrer">
                     <span className="project-index">{String(index + 1).padStart(2, '0')}</span>
