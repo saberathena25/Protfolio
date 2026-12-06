@@ -1,6 +1,6 @@
 # Portfolio
 
-A personal site for a designer or developer: a counted preloader, an
+My personal site for a designer or developer: a counted preloader, an
 oversized name, a services marquee, a selected-work grid with parallax and a
 cursor-following label, an about teaser, an expanding services list, rotating
 testimonials and a contact section with a working form. Each project has a
